@@ -1,0 +1,44 @@
+% Use mathptmx package to use times new roman font style in math env
+% \usepackage{mathptmx,amsfonts}
+% \usepackage{txfonts}
+
+% \usepackage{unicode-math} 
+% \setmathfont{XITS Math}[math-style=ISO,bold-style=ISO] 
+% \setmathfont{XITS Math}[range={cal, bfcal}, StylisticSet=1] 
+
+% Use threeparttable package to control footnotes in table
+\usepackage{threeparttable}
+
+% Use roman numbers in a simpler type
+\def\roman#1{\uppercase\expandafter{\romannumeral#1}}
+
+% Math roman
+
+\def\mrm#1{\mathrm{#1}}
+
+% Characteristic field denote
+
+\def\cmf#1#2{$\mathbf{#1}_\text{#2}$}
+
+% Text bold font
+
+\def\tbf#1{\textbf{#1}}
+
+% Math bold font, must used in equation environment
+
+\def\mbf#1{\mathbf{#1}}
+
+% Simple color command
+
+% Revision a
+\def\Ra{\textcolor{black}}
+
+% Revision b
+\def\Rb{\textcolor{black}}
+
+% Sum with limits
+
+\def\limsum#1#2{\sum\limits_{#1}^{#2}}
+
+
+\def\deg{$^\circ$}
